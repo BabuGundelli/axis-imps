@@ -1,0 +1,41 @@
+
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven {
+            name = "oliveNexus"
+            url = uri('https://maven.olivecrypto.com/repository/olive-maven-release/')
+           allowInsecureProtocol = true
+            credentials {
+                username = 'olive-ci-deployer'.trim()
+                password = 'Olive123!'.trim()
+            }
+            authentication {
+                create("basic", BasicAuthentication)
+            }
+        }
+    }
+}
+
+rootProject.name = 'AXIS-IMPS'
+
+include 'axis-imps-channel'
+include 'axis-imps-fin-inward'
+include 'axis-imps-fin-outward'
+include 'axis-imps-meta-inward'
+include 'axis-imps-meta-outward'
+
+project(':axis-imps-channel').projectDir =
+        file('applications/axis-imps-channel')
+
+project(':axis-imps-fin-inward').projectDir =
+        file('applications/axis-imps-fin-inward')
+
+project(':axis-imps-fin-outward').projectDir =
+        file('applications/axis-imps-fin-outward')
+
+project(':axis-imps-meta-inward').projectDir =
+        file('applications/axis-imps-meta-inward')
+
+project(':axis-imps-meta-outward').projectDir =
+        file('applications/axis-imps-meta-outward')
