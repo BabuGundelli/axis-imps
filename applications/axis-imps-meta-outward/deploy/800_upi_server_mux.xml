@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<mux class="org.jpos.q2.iso.QMUX" logger="Q2" name="upi-server-mux">
+  <space>OLIVE.UPI.SIM</space>
+  <in>upi-receive</in>
+  <out>upi-send</out>
+  <request-listener class="org.jpos.bsh.BSHRequestListener" logger="Q2">
+          <property name="source" value="scripts/npci.bsh" />
+  </request-listener> 
+</mux>

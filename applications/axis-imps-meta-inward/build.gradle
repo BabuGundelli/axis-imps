@@ -1,0 +1,124 @@
+plugins {
+	id 'java'
+	id 'eclipse'
+	id 'org.springframework.boot' version '3.5.14'
+	id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'olivecrypto.imps3'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+bootJar {
+    enabled = true
+    mainClass.set("olivecrypto.imps.ImpsApplication")
+    archiveBaseName.set("axis-imps-meta-inward")
+   
+}
+
+jar.enabled=false
+
+configurations {
+	compileOnly {
+		extendsFrom annotationProcessor
+	}
+}
+repositories {
+ 	mavenCentral()
+     maven {
+            name = "oliveNexus"
+            url = uri('https://maven.olivecrypto.com/repository/olive-maven-snapshot/')
+           allowInsecureProtocol = true
+            credentials {
+                username = 'olive-ci-deployer'.trim()
+                password = 'Olive123!'.trim()
+            }
+            authentication {
+                create("basic", BasicAuthentication)
+            }
+        }
+        maven {
+        url = uri('https://maven.olivecrypto.com/repository/olive-maven-release/')
+        credentials {
+            username = 'olive-ci-deployer'
+            password = 'Olive123!'
+        }
+    }
+   }
+
+dependencies {
+
+	implementation 'olivecrypto:olive-jpos:2.1.0-RELEASE@jar' 
+    //implementation project(':inward-meta')
+    //implementation "com.olivecrypto.imps:inward-meta:${sharedModulesVersion}"
+	implementation 'olivecrypto-oneimpssit:inward-meta:0.0.2-20261201.101827-1@jar'
+	implementation 'olivecrypto-oneimps:imps-data:1.0.13-RELEASE:prod@jar'
+	
+    // Spring Boot starters
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-webflux'
+
+    // Spring Security (for SecurityConfig, HttpSecurity, UserDetailsService, BCrypt, etc.)
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+
+    // API documentation
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.2.0'
+
+    // Observability & resilience
+    implementation 'io.micrometer:micrometer-registry-prometheus'
+
+    // Networking & XML
+    implementation 'io.netty:netty-all:4.1.100.Final'
+    implementation 'org.jdom:jdom:1.1.2'
+     // consider keeping only one JDOM version
+
+    // Messaging / SOAP / XML binding
+    implementation 'jakarta.xml.soap:jakarta.xml.soap-api:3.0.0'
+    implementation 'com.sun.xml.messaging.saaj:saaj-impl:3.0.0'
+    implementation 'jakarta.xml.bind:jakarta.xml.bind-api:4.0.2'
+    implementation 'org.glassfish.jaxb:jaxb-runtime:4.0.5'
+
+    // Utility libs
+    implementation 'bsh:bsh:1.3.0'
+    implementation 'commons-codec:commons-codec:1.16.0'
+   // implementation 'com.fasterxml.jackson.dataformat:jackson-dataformat-xml'
+    implementation 'com.google.code.gson:gson:2.13.1'
+    implementation 'org.apache.commons:commons-lang3:3.14.0'
+    implementation 'org.apache.httpcomponents.client5:httpclient5:5.5'
+    implementation 'org.apache.httpcomponents.client5:httpclient5-fluent:5.5'
+    implementation 'org.apache.httpcomponents.core5:httpcore5:5.3'
+   // implementation 'javax.servlet:javax.servlet-api:4.0.1'
+    implementation 'com.sun.istack:istack-commons-runtime:4.2.0'
+	implementation 'commons-cli:commons-cli:1.10.0'
+
+    // Database
+    runtimeOnly 'com.oracle.database.jdbc:ojdbc11'
+
+    // Lombok
+    compileOnly 'org.projectlombok:lombok:1.18.34'
+    annotationProcessor 'org.projectlombok:lombok:1.18.34'
+
+    // Testing
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.mockito:mockito-core'
+    testImplementation 'org.mockito:mockito-inline:5.2.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+
+tasks.named('test') {
+	enabled = false
+    useJUnitPlatform()
+}
+
+tasks.withType(JavaCompile) {
+    options.compilerArgs += ["-parameters"]
+}
+

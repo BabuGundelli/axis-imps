@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<server class="org.jpos.q2.iso.QServer" logger="Q2" name="upiServer">
+    <attr name="port" type="java.lang.Integer">43100</attr>
+    <attr name="minSessions" type="java.lang.Integer">1</attr>
+    <attr name="maxSessions" type="java.lang.Integer">2</attr>
+	<space>OLIVE.UPI.SIM</space> 
+ 	<in>upi-send</in>
+	<out>upi-receive</out>
+   <channel class="org.jpos.iso.channel.NACChannel" logger="Q2"
+       packager="org.jpos.iso.packager.XMLPackager">
+   </channel>   	
+</server> 

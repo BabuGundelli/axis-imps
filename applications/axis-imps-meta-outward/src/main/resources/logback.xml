@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configuration scan="true" scanPeriod="30 seconds">
+	<appender name="dailyRollingFileAppender"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<File>./logs/axis-imps.log</File>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<!-- daily rollover -->
+			<FileNamePattern>./logs/axis-imps.%d{yyyy-MM-dd}.%i.log.gz
+			</FileNamePattern>
+			<!-- keep 30 days' worth of history -->
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>5GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+		<encoder>
+			<Pattern>%d [%thread] %-5level %logger{35} [%file:%line] - %msg %n
+			</Pattern>
+		</encoder>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_DAILY_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="dailyRollingFileAppender" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+	<appender name="IMPSXML_LOG"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./logs/impsxml_log.log</file>
+		<encoder>
+			<pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/impsxml_log.%d{yyyy-MM-dd}.%i.log.gz
+			</fileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>5GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+
+	<!-- added ESB file logging -->
+
+	<!-- <appender name="ESB_FILE" -->
+	<!-- class="ch.qos.logback.core.rolling.RollingFileAppender"> -->
+	<!-- <file>./logs/esb.log</file> -->
+	<!-- <rollingPolicy -->
+	<!-- class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy"> -->
+	<!-- <fileNamePattern>./logs/esb.%d{yyyy-MM-dd}.log</fileNamePattern> -->
+	<!-- <maxHistory>30</maxHistory> -->
+	<!-- </rollingPolicy> -->
+	<!-- <encoder> -->
+	<!-- <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} 
+		- -->
+	<!-- %msg%n</pattern> -->
+	<!-- </encoder> -->
+	<!-- </appender> -->
+
+	<appender name="ESB_FILE"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./logs/esb.log</file>
+		<encoder>
+			<pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/esb.%d{yyyy-MM-dd}.%i.log.gz
+			</fileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>5GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_XML_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="IMPSXML_LOG" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+	<appender name="FILE_ERROR"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./logs/imps_error.log</file>
+		<encoder>
+			<!-- <pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n</pattern> -->
+			<pattern>%date %level %msg%n</pattern>
+		</encoder>
+		<filter class="ch.qos.logback.classic.filter.LevelFilter">
+			<level>ERROR</level>
+			<onMatch>ACCEPT</onMatch>
+			<onMismatch>DENY</onMismatch>
+		</filter>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<FileNamePattern>./logs/imps_error.%d{yyyy-MM-dd}.%i.log.gz
+			</FileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>100MB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_ERROR_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="FILE_ERROR" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock>default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+	<appender name="HIKARI_POOL"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./log/HIKARI_POOL.log</file>
+		<encoder>
+			<pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/HIKARI_POOL.%d{yyyy-MM-dd}.%i.log
+			</fileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>100MB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_HIKARI_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="HIKARI_POOL" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+	<appender name="OLIVE_THREAD_POOL"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./log/olive_thread_pool.log</file>
+		<encoder>
+			<pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/olive_thread_pool.%d{yyyy-MM-dd}.%i.log.gz
+			</fileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>5GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_THREAD_POOL_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="OLIVE_THREAD_POOL" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+	<appender name="aspect"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./log/aspect.log</file>
+		<encoder>
+			<pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/aspect.%d{yyyy-MM-dd}.%i.log.gz
+			</fileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>5GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_ASPECT_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="aspect" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+	<logger name="ASPECT" additivity="false" level="debug">
+		<appender-ref ref="ASYNC_ASPECT_FILE" />
+	</logger>
+	<logger name="olivecrypto.async" additivity="false"
+		level="debug">
+		<appender-ref ref="ASYNC_THREAD_POOL_FILE" />
+	</logger>
+	<logger name="org.hibernate.stat" additivity="false">
+		<level value="DEBUG" />
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</logger>
+	<appender name="STDOUT"
+		class="ch.qos.logback.core.ConsoleAppender">
+		<layout class="ch.qos.logback.classic.PatternLayout">
+			<Pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} -
+				%msg%n</Pattern>
+		</layout>
+	</appender>
+	<appender name="http-stats"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<File>./logs/http-stats.log</File>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<FileNamePattern>./logs/http-stats.%d{yyyy-MM-dd}.log
+			</FileNamePattern>
+			<maxHistory>30</maxHistory>
+		</rollingPolicy>
+		<encoder>
+			<Pattern>%d [%thread] %-5level %logger{35} [%file:%line] - %msg %n
+			</Pattern>
+		</encoder>
+	</appender>
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_HTTP_STATS_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold>
+		<!-- default 20, means drop lower event when has 20% capacity remaining -->
+		<appender-ref ref="http-stats" />
+		<queueSize>512</queueSize>
+		<!-- default 256 -->
+		<includeCallerData>true</includeCallerData>
+		<!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+
+	<appender name="IMPSREQTRACE_LOG"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./logs/imps_trace.log</file>
+
+		<encoder>
+			<pattern>%date %level %msg%n</pattern>
+		</encoder>
+
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<FileNamePattern>./logs/imps_trace.%d{yyyy-MM-dd}.%i.log.gz
+			</FileNamePattern>
+			<maxHistory>30</maxHistory>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>2GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+
+
+	</appender>
+
+	<logger name="http-pool" additivity="false">
+		<level value="TRACE" />
+		<appender-ref ref="ASYNC_HTTP_STATS_FILE" />
+	</logger>
+	<logger name="com.zaxxer.hikari.pool.HikariPool" level="error"
+		additivity="false">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</logger>
+	<logger name="com.olivecrypto" level="debug" additivity="false">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</logger>
+	<logger name="com.olivecrypto" level="debug" additivity="false">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</logger>
+	<logger name="com.olivecrypto" level="error" additivity="false">
+		<appender-ref ref="STDOUT" />
+	</logger>
+	<logger name="com.olivecrypto" level="debug" additivity="false">
+		<!-- <appender-ref ref="STDOUT" /> -->
+		<appender-ref ref="ASYNC_XML_FILE" />
+	</logger>
+	<!-- <logger name="org.apache.http.wire" level="debug" additivity="false"> 
+		<appender-ref ref="dailyRollingFileAppender" /> </logger> -->
+	<root level="error">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+		<!-- <appender-ref ref="STDOUT" /> -->
+	</root>
+	<!-- <root level="ERROR"> <appender-ref ref="FILE_ERROR" /> </root> -->
+	<logger name="com.olivecrypto" level="debug" additivity="false">
+		<!-- <appender-ref ref="STDOUT" /> -->
+		<appender-ref ref="ASYNC_ERROR_FILE" />
+	</logger>
+	<logger name="com.zaxxer.hikari.pool.HikariPool" level="debug"
+		additivity="false">
+		<appender-ref ref="ASYNC_HIKARI_FILE" />
+	</logger>
+	<logger name="IMPSXML" additivity="false">
+		<level value="DEBUG" />
+		<appender-ref ref="ASYNC_XML_FILE" />
+	</logger>
+	<logger name="com.zaxxer.hikari.pool.HikariPool" level="debug"
+		additivity="false">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</logger>
+	<logger name="IMPSREQTRACE" level="debug" additivity="false">
+		<appender-ref ref="IMPSREQTRACE_LOG" /> 
+	</logger>
+	<!-- <logger name="ESB" level="DEBUG"> -->
+	<!-- <appender-ref ref="ESB_FILE" /> -->
+	<!-- </logger>-->
+	<logger name="ESB" level="DEBUG" additivity="false">
+		<appender-ref ref="ESB_FILE" />
+	</logger>
+</configuration>

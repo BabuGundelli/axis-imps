@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="output" path="bin/default"/>
+	<classpathentry output="bin/main" kind="src" path="src/main/java">
+		<attributes>
+			<attribute name="gradle_scope" value="main"/>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry output="bin/main" kind="src" path="src/main/resources">
+		<attributes>
+			<attribute name="gradle_scope" value="main"/>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry output="bin/test" kind="src" path="src/test/java">
+		<attributes>
+			<attribute name="gradle_scope" value="test"/>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21/"/>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.34/861d5074b9a04a7f1c1e128584a66b2b815fc3d4/lombok-1.18.34-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.34/ec547ef414ab1d2c040118fb9c1c265ada63af14/lombok-1.18.34.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value=""/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/olivecrypto/olive-jpos/2.1.0-RELEASE/aacdea0e107054337450f34ec1ff262d5a990a8d/olive-jpos-2.1.0-RELEASE.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/olivecrypto-oneimpssit/outward-fin/0.0.6-20261201.093127-1/3353faa7fa87f5eff07161f5109ae58514053cad/outward-fin-0.0.6-20261201.093127-1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/olivecrypto-oneimps/imps-data/1.0.26-20261104.063017-1/e527eaa7dbaa7ba0095561cf240311179a062f1/imps-data-1.0.26-20261104.063017-1-uat.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/bsh/bsh/1.3.0/1fed35193d56470f46c0fb33917e3e82c0c42358/bsh-1.3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jdom/jdom2/2.0.6.1/2493435437502ccc285afeb63b4f3d7a3a942afd/jdom2-2.0.6.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jdom/jdom2/2.0.6.1/dc15dff8f701b227ee523eeb7a17f77c10eafe2f/jdom2-2.0.6.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jdom/jdom/1.1.2/9e577797049692af1d82d4ed73376960cdd202fd/jdom-1.1.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jdom/jdom/1.1.2/c20c316ed6d045f06060d22ca98a056637ccaf0a/jdom-1.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.javatuples/javatuples/1.2/a7495f5370bdfcf46c6f3c6ed0badf52877aa467/javatuples-1.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.javatuples/javatuples/1.2/507312ac4b601204a72a83380badbca82683dd36/javatuples-1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/joda-time/joda-time/2.7/1fc633cf2a3f5a1767ef28b81ebc5d0ecfa1ffda/joda-time-2.7-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/joda-time/joda-time/2.7/5599707a3eaad13e889f691b3af78c8c03842195/joda-time-2.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/commons-httpclient/commons-httpclient/3.1/c6d6ea83d0cf16d3ed9c1b7e600fa0f60b9d3159/commons-httpclient-3.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/commons-httpclient/commons-httpclient/3.1/964cd74171f427720480efdec40a7c7f6e58426a/commons-httpclient-3.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpmime/4.5.5/71b1d0751e1beb9f815f26f2f23f304b162f70b1/httpmime-4.5.5-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpmime/4.5.5/8281b24b8a493374cd2aa8a90c4156588f7dbcb6/httpmime-4.5.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient-cache/4.5.5/f619aff61d2307f2f01de79ca4ffb554f695d7c3/httpclient-cache-4.5.5-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient-cache/4.5.5/8115af15235c603db957db37f24e0faa168474f7/httpclient-cache-4.5.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.5/9fd59f6f22326a4241f9524fdfd66a1f34824054/httpclient-4.5.5-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.5/1603dfd56ebcd583ccdf337b6c3984ac55d89e58/httpclient-4.5.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.16.0/57c67a979689051a455570196d0f48134db9909e/commons-codec-1.16.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.16.0/4e3eb3d79888d76b54e28b350915b5dc3919c9de/commons-codec-1.16.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.1/291e19613797898e0b2ba95553c874c1d07e00c1/gson-2.13.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.13.1/853ce06c11316b33a8eae5e9095da096a9528b8f/gson-2.13.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-data-jpa/3.5.14/3cfff64933c2010a7e2823a86562d945c0bfbcc1/spring-boot-starter-data-jpa-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-data-jpa/3.5.14/3cfff64933c2010a7e2823a86562d945c0bfbcc1/spring-boot-starter-data-jpa-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-web-services/3.5.14/aac7444ad14a6c2f54f531ad43e6cff2a285b4b0/spring-boot-starter-web-services-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-web-services/3.5.14/aac7444ad14a6c2f54f531ad43e6cff2a285b4b0/spring-boot-starter-web-services-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-web/3.5.14/5ee8f5240c3ca3e31ade689d3b0f902c45c6e08/spring-boot-starter-web-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-web/3.5.14/7c188e3c435c305a240a325952559d688ed61d8/spring-boot-starter-web-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-webflux/3.5.14/66dcca068187f3f445fc6d7d9ca25d2272e08ce9/spring-boot-starter-webflux-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-webflux/3.5.14/66dcca068187f3f445fc6d7d9ca25d2272e08ce9/spring-boot-starter-webflux-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-activemq/3.5.14/7ccb6fee4ab18387b2ad9de11264ea36d025909/spring-boot-starter-activemq-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-activemq/3.5.14/7ccb6fee4ab18387b2ad9de11264ea36d025909/spring-boot-starter-activemq-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jms/6.2.18/b4896e287a2a1469ecee8b3702397b8425bca644/spring-jms-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jms/6.2.18/ed39ab8983f8d0d9a7a31d825dc293e78d39cb7c/spring-jms-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.cloud/spring-cloud-context/4.1.0/5237003b1ab7f7aa1bb37ac9be2f2d7413b2c67b/spring-cloud-context-4.1.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.cloud/spring-cloud-context/4.1.0/32c784465c4bbc3ba64646940923ec2ed99e6762/spring-cloud-context-4.1.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-security/3.5.14/f2eb83191c538564954b18342442910afba32398/spring-boot-starter-security-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-security/3.5.14/f2eb83191c538564954b18342442910afba32398/spring-boot-starter-security-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5-fluent/5.5/f4779d31b0c0cbdb3a3802d435327256954d648/httpclient5-fluent-5.5-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5-fluent/5.5/4c4f28fd0097b177b1eb71f1b3e166b9ecf2ea93/httpclient5-fluent-5.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5/5.5/a8cb297ef292cd6c3eded0ce4126b4ed0862517/httpclient5-5.5-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.client5/httpclient5/5.5/4b3d253351cf74eb0ae8eb21ca5a5fb9815ef861/httpclient5-5.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5-h2/5.3.6/8277c5abdc95c8198004b6822f2cc2d8108ac107/httpcore5-h2-5.3.6-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5-h2/5.3.6/5b4b321d0001aac957f5db293e3cbc4099fc15b8/httpcore5-h2-5.3.6.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5/5.3/4fd008978a58993f1f23fd0109ab7541a21b5fd9/httpcore5-5.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents.core5/httpcore5/5.3/a30e0b837732ac0e034c196dbdfcd8208d347a72/httpcore5-5.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.nimbusds/nimbus-jose-jwt/9.1.2/4ae60456614484cee9a311f8d847752d3604a96e/nimbus-jose-jwt-9.1.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.nimbusds/nimbus-jose-jwt/9.1.2/1b236fa33524b2384cd47537af1a3dc18c7f0586/nimbus-jose-jwt-9.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcprov-jdk15on/1.70/6245e15dd47e5fc33cff275df61662e0a8e5958f/bcprov-jdk15on-1.70-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcprov-jdk15on/1.70/4636a0d01f74acaf28082fb62b317f1080118371/bcprov-jdk15on-1.70.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.ws/spring-ws-core/4.1.3/c7b8a7348eceec0419afcd6b8b49e8564ee2ff42/spring-ws-core-4.1.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.ws/spring-ws-core/4.1.3/47d744a05b41002241d7bdfb53148b2b234d47a6/spring-ws-core-4.1.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.ws/spring-xml/4.1.3/be71818e9ab80ef64fbfd433a6f86d1a61956149/spring-xml-4.1.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.ws/spring-xml/4.1.3/fa06d63d9993c5028c368c3b3ddc24aeb858d153/spring-xml-4.1.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.sun.xml.messaging.saaj/saaj-impl/3.0.2/79829f2b4b1a24b9631b6e94e3b034414a816fec/saaj-impl-3.0.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.sun.xml.messaging.saaj/saaj-impl/3.0.2/5d8c1f0b6b759bd84730708fe2ffd11ceba12dcf/saaj-impl-3.0.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.xml.ws/jakarta.xml.ws-api/3.0.1/490971cd75d71e64cfec42a4324c3af6a54db690/jakarta.xml.ws-api-3.0.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.xml.ws/jakarta.xml.ws-api/3.0.1/5a800fc4e47fc988fd5acfc33a3bf94a9e64d790/jakarta.xml.ws-api-3.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.xml.soap/jakarta.xml.soap-api/3.0.1/6d0049f01885c492326fe09f2297fb1bdbef3326/jakarta.xml.soap-api-3.0.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.xml.soap/jakarta.xml.soap-api/3.0.1/f96df5961c8bb8260daddec1b07ee5757939a3a2/jakarta.xml.soap-api-3.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.glassfish.jaxb/jaxb-runtime/4.0.2/d8ac8efda28069eab004c99cc43202cafe8184a4/jaxb-runtime-4.0.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.glassfish.jaxb/jaxb-runtime/4.0.2/e4e4e0c5b0d42054d00dc4023901572a60d368c7/jaxb-runtime-4.0.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.glassfish.jaxb/jaxb-core/4.0.6/ecee339f1ef3121e9f562e79cfb4c001afd2673a/jaxb-core-4.0.6-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.glassfish.jaxb/jaxb-core/4.0.6/8e61282303777fc98a00cc3affd0560d68748a75/jaxb-core-4.0.6.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springdoc/springdoc-openapi-starter-webmvc-ui/2.2.0/1741a3408bdfcb56669fad5c96f7622ad82028/springdoc-openapi-starter-webmvc-ui-2.2.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springdoc/springdoc-openapi-starter-webmvc-ui/2.2.0/178d8ed6714d78b8b475c45bc60642a9232fcb70/springdoc-openapi-starter-webmvc-ui-2.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springdoc/springdoc-openapi-starter-webmvc-api/2.2.0/23a546db0aa5fd08f367982f6400841bf06b0fc6/springdoc-openapi-starter-webmvc-api-2.2.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springdoc/springdoc-openapi-starter-webmvc-api/2.2.0/3a7a3a7ecd2537203961d83cabc6d642f294ddb/springdoc-openapi-starter-webmvc-api-2.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springdoc/springdoc-openapi-starter-common/2.2.0/8adad93c315c6decbe2a8ababc3057ac0163ca61/springdoc-openapi-starter-common-2.2.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springdoc/springdoc-openapi-starter-common/2.2.0/352343daae911b5d95c718c4a3c461cf94b4707b/springdoc-openapi-starter-common-2.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-core-jakarta/2.2.15/9ecf16b9f7e3b1edd8063aaa5db5c137eeed8519/swagger-core-jakarta-2.2.15-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-core-jakarta/2.2.15/6c85064b85f895b7f0c0819d950995274c0931a4/swagger-core-jakarta-2.2.15.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.xml.bind/jakarta.xml.bind-api/4.0.0/b8e46353907cfaccef843fff62d72476f8ad88ce/jakarta.xml.bind-api-4.0.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.xml.bind/jakarta.xml.bind-api/4.0.0/bbb399208d288b15ec101fa4fcfc4bd77cedc97a/jakarta.xml.bind-api-4.0.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.jws/jakarta.jws-api/3.0.0/6292da378d6d3954c8cfc0a7e8207bdcd019b900/jakarta.jws-api-3.0.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.jws/jakarta.jws-api/3.0.0/af8955221689acfde96fbd4b2c1c270589bc6903/jakarta.jws-api-3.0.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-registry-prometheus/1.15.11/7486bbf03d76333abc483d59dc89f9a15e9d58ea/micrometer-registry-prometheus-1.15.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-registry-prometheus/1.15.11/705f0c503e04f8eeb898dfd181fac3196a4322d9/micrometer-registry-prometheus-1.15.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.ibm.mq/com.ibm.mq.jakarta.client/9.4.0.5/fa271d4193ad49ab792f4cdede5ede91e03ea2da/com.ibm.mq.jakarta.client-9.4.0.5-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.ibm.mq/com.ibm.mq.jakarta.client/9.4.0.5/4fc099a1a36aedbb7fbd30b87e60ca4dbf11aac3/com.ibm.mq.jakarta.client-9.4.0.5.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jaxen/jaxen/2.0.1/cb4b32b799244ed27a73adae43c3378877ad6103/jaxen-2.0.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jaxen/jaxen/2.0.1/53573094199cf53cf546455bc778accdb64495e0/jaxen-2.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.2/ecf26c7507d67782a3bbd148d170b31dfad001aa/commons-logging-1.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.2/4bfc12adfe4842bf07b657f0369c4cb522955686/commons-logging-1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.38.0/89b24f7eb69d776239d46ae4979e3d61a0784a9/error_prone_annotations-2.38.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.38.0/fc0ae991433e8590ba51cd558421478318a74c8c/error_prone_annotations-2.38.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-jdbc/3.5.14/ad70773db441224e93933fa17010fa38d99eb3ad/spring-boot-starter-jdbc-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-jdbc/3.5.14/9816b6deced45f0aeea3dc9de956a76531f54cd6/spring-boot-starter-jdbc-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-json/3.5.14/ba34a639e6b0a16543f6fedeaac9391d2d0641c6/spring-boot-starter-json-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-json/3.5.14/74f384df64ca6c00c673b4dbe00777caad025625/spring-boot-starter-json-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter/3.5.14/9245e94004edb868154c7c4aa4dda92c26f9e4f6/spring-boot-starter-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter/3.5.14/b5c27857ff9bc2c549a7ddf2f0ae471a7d5dadf6/spring-boot-starter-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hibernate.orm/hibernate-core/6.6.49.Final/e5140c14d1ae0981974822a8ed7cef9d5b2793de/hibernate-core-6.6.49.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hibernate.orm/hibernate-core/6.6.49.Final/7f698012bf0f20ec8958996d074a5d549387339d/hibernate-core-6.6.49.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-jpa/3.5.11/68ff73a712bd889c0e598be916953d553238f4e7/spring-data-jpa-3.5.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-jpa/3.5.11/8e1102492873bbee695530a6210076d30e6d03af/spring-data-jpa-3.5.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aspects/6.2.18/a527d7c0e8cfac6ac573502d893b3526df60eafa/spring-aspects-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aspects/6.2.18/2b150260a6b95c74a37a3d1844c057c223132cda/spring-aspects-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-tomcat/3.5.14/e89c8bcfc26b2e2c195decc41fb24f90340445d2/spring-boot-starter-tomcat-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-tomcat/3.5.14/f861128ce482f4f9072ab163fdb1684cca58cd2d/spring-boot-starter-tomcat-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-webmvc/6.2.18/66b748e9febf6350b37a64bddfcec2e7b4efd5a4/spring-webmvc-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-webmvc/6.2.18/b0ed5593791c86d0352e796a9247ab38b8dc6573/spring-webmvc-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-webflux/6.2.18/824c57e1074eafb970c3d8594c6f1fd7e9d36fa6/spring-webflux-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-webflux/6.2.18/e1813007046c974ae878509964f458c33536e77d/spring-webflux-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-web/6.5.10/52bce18f298ff6dff589ac5e72c45463fef4d884/spring-security-web-6.5.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-web/6.5.10/ae0ea6e20d629a6b2fd30622cac87d7ea326d287/spring-security-web-6.5.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-web/6.2.18/e7ebad4e12b4ae8340a36a999fe65f340e3b38ab/spring-web-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-web/6.2.18/ac559d752f215711184cb1bdcc941c83eef2cf3/spring-web-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-reactor-netty/3.5.14/53f77f856a493d75c1c1d31770709ee1e047d0fd/spring-boot-starter-reactor-netty-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-reactor-netty/3.5.14/9994bb1ed6cebd3a2d0f2198d18b25da5f30ef20/spring-boot-starter-reactor-netty-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-oxm/6.2.18/505347668795e5e921fc3ef53623bb130b1b4f80/spring-oxm-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-oxm/6.2.18/ae70e43e2516c5931184040831371ec446029020/spring-oxm-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.activemq/activemq-client/6.1.8/39688af1942eafad477e43b03a463720415732ab/activemq-client-6.1.8-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.activemq/activemq-client/6.1.8/8577bfd1b38e5ded4304c6e3a847470768e59c01/activemq-client-6.1.8.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-messaging/6.2.18/2fd03de9bc5dd95f326f8ab084be7a77a18280e2/spring-messaging-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-messaging/6.2.18/f9aa3fecbb9a120e45f8e18b154dadac1e5fbed3/spring-messaging-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-orm/6.2.18/99cd28f38bb3d75dce6d5cf68c2ba2f723d63e9e/spring-orm-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-orm/6.2.18/ac20313e6edf76c976764d30b69ffe74cc59fa67/spring-orm-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jdbc/6.2.18/ccd352308d153a584c4caef0bb1ada4994235517/spring-jdbc-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jdbc/6.2.18/42b6a6426f721f4d2ab97dc5b895c7c7cbd909c7/spring-jdbc-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-tx/6.2.18/73cc40383fbbe81f6690e996feedfc125750a405/spring-tx-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-tx/6.2.18/446f10c5e8dcf1989ac673775ecb0f2d046f325/spring-tx-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-config/6.5.10/13019290aab3946148f1c8e34d0805f6018e3db9/spring-security-config-6.5.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-config/6.5.10/fed6b41c4a28776498955ff10657663427b14b47/spring-security-config-6.5.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-autoconfigure/3.5.14/8dc952dc463a0e287ca200a1ec24ff8b64d5c02f/spring-boot-autoconfigure-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-autoconfigure/3.5.14/6f32dc26a8f393da81980aeeb019f308964e3413/spring-boot-autoconfigure-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot/3.5.14/372bf0abaeef868808246300f0807a03b0b1caad/spring-boot-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot/3.5.14/f705f188db19fe4ce2e1c950768bdba730b61ae1/spring-boot-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-core/6.5.10/105c622376cae7371a9fd6402d569a3191bf28f2/spring-security-core-6.5.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-core/6.5.10/49466e9a45ee1918c575c3d7abb0ce68eb622f6/spring-security-core-6.5.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-context/6.2.18/92a91ef17bd78ae34e4d4e233a6fb429ec43330e/spring-context-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-context/6.2.18/1a72212a83d5a6cfd60def1fd1b7f22ff6cb1c3c/spring-context-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/6.2.18/47bf6e82c052d6b0edad50f006b63e89b778e37/spring-aop-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/6.2.18/f1a9b97b034f613ebdcec3784075e2f33e137be0/spring-aop-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-commons/3.5.11/4383f2b4be2c5cc69822113644855b8e1ab1e802/spring-data-commons-3.5.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-commons/3.5.11/15b5669cba90723419c77da12955427f1b38bd74/spring-data-commons-3.5.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/6.2.18/ef2c2ac026f5250cb6d206af6261d88c36274b66/spring-beans-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/6.2.18/155c5d922c4975b3823b2bd08ed61438ba77d1f1/spring-beans-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/6.2.18/543aef5ea2278ac338ff774d7e281e4815bdf7fa/spring-expression-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/6.2.18/ab31ebbfb6ff1ef89b0ed92c289285c9f79658f3/spring-expression-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/6.2.18/ad015601b09a6cb4beb26e3f30ff7ed6f14e39fa/spring-core-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/6.2.18/6a32464668a1666a87a62fd72fe50cbbbcacf672/spring-core-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-core/1.15.11/f92e0eacd1ee5764c350569490c3b9d3edefb4ae/micrometer-core-1.15.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-core/1.15.11/84880dcd682df906b58a344952d4d937eeb1aee2/micrometer-core-1.15.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.15.11/1881c55a087a02ebe67bf615f9a18432e8b0c113/micrometer-observation-1.15.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.15.11/c8617ccce41d922de569e904b765a6c70499cc97/micrometer-observation-1.15.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-crypto/6.5.10/5cddebc00473e7934f6a86b256103f7ad541cfef/spring-security-crypto-6.5.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-crypto/6.5.10/dd72e8572e0b52a5674a2f6db153eb01d286a3f5/spring-security-crypto-6.5.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/229e4c0eae80465381ae02adf61bca5558360777/httpcore-4.4.16-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/51cf043c87253c9f58b539c9f7e44c8894223850/httpcore-4.4.16.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.zaxxer/HikariCP/6.3.3/acee821b85e3825f4f2de1bcc3b529c015bcb2ab/HikariCP-6.3.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.zaxxer/HikariCP/6.3.3/7c5aec1e47a97ff40977e0193018865304ea9585/HikariCP-6.3.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-logging/3.5.14/b826e355bd26163aaa672bc178f7c637630316d6/spring-boot-starter-logging-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-logging/3.5.14/1b98679309ddb8e1bcd4ae9442149754775c4f91/spring-boot-starter-logging-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-classic/1.5.32/bf2c6ab425ea9f5549061ab664b21c851183030a/logback-classic-1.5.32-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-classic/1.5.32/2b1042c50f508f2eb402bd4d22ccbdf94cc37d2e/logback-classic-1.5.32.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-to-slf4j/2.24.3/96261e670fcfe8f8d2a6ff97669b47155286fdf7/log4j-to-slf4j-2.24.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-to-slf4j/2.24.3/da1143e2a2531ee1c2d90baa98eb50a28a39d5a7/log4j-to-slf4j-2.24.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.slf4j/jul-to-slf4j/2.0.17/ddf86d49b5af339fd69a97d72e8ecf73a7953f6b/jul-to-slf4j-2.0.17-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.slf4j/jul-to-slf4j/2.0.17/524cb6ccc2b68a57604750e1ab8b13b5a786a6aa/jul-to-slf4j-2.0.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.17/d7da5e7fecb3544b1e32f86dc0ef5d5ecf9f381b/slf4j-api-2.0.17-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.17/d9e58ac9c7779ba3bf8142aff6c830617a7fe60f/slf4j-api-2.0.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.github.stephenc.jcip/jcip-annotations/1.0-1/2064ac5ff426f3c02656aedc317952b82463782f/jcip-annotations-1.0-1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.github.stephenc.jcip/jcip-annotations/1.0-1/ef31541dd28ae2cefdd17c7ebf352d93e9058c63/jcip-annotations-1.0-1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jvnet.staxex/stax-ex/2.1.0/44bed456176e0279f4483421844e3534fa77e266/stax-ex-2.1.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jvnet.staxex/stax-ex/2.1.0/33160568d70c01da407f8ba982bacf283d00ad4a/stax-ex-2.1.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.activation/jakarta.activation-api/2.1.4/a37bf73633c6a43e25953074ac6a28a67f0d9305/jakarta.activation-api-2.1.4-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.activation/jakarta.activation-api/2.1.4/9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8/jakarta.activation-api-2.1.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-core/1.3.10/d672d19db28cd6606dc1255904d1ce7be47ed507/prometheus-metrics-core-1.3.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-core/1.3.10/30c645782bc458a4868f59a9218c8395250a9f69/prometheus-metrics-core-1.3.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-tracer-common/1.3.10/7871f9f0bd08414ddcd87bcc938ed796ba50e1dc/prometheus-metrics-tracer-common-1.3.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-tracer-common/1.3.10/abf6e4d1a41d96e37b200606e121697751794a45/prometheus-metrics-tracer-common-1.3.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk18on/1.78.1/3aeaf221772ad0c9c04593688cb86c6eb74d48b9/bcpkix-jdk18on-1.78.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk18on/1.78.1/17b3541f736df97465f87d9f5b5dfa4991b37bb3/bcpkix-jdk18on-1.78.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.78.1/8d2e0747f5d806f39a602f7f91610444d88c4e2c/bcutil-jdk18on-1.78.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.78.1/5353ca39fe2f148dab9ca1d637a43d0750456254/bcutil-jdk18on-1.78.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcprov-jdk18on/1.78.1/70f58ec93da543dda6a21614b768cb2e386fd512/bcprov-jdk18on-1.78.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcprov-jdk18on/1.78.1/39e9e45359e20998eb79c1828751f94a818d25f8/bcprov-jdk18on-1.78.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.jms/jakarta.jms-api/3.1.0/5342c68e4ba3171db964975cf936cc618899f656/jakarta.jms-api-3.1.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.jms/jakarta.jms-api/3.1.0/e194cf91a3f908e4846542849ac11a8e0b3c68ad/jakarta.jms-api-3.1.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.json/json/20240303/1245e385b5212a5a1403458d23aebcf8b0a11463/json-20240303-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.json/json/20240303/ebb88e8fb5122b7506d5cf1d69f1ccdb790d22a/json-20240303.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.webjars/swagger-ui/5.2.0/c48d665a3f3a5d73afa34982953d3c31acc1d1dd/swagger-ui-5.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.annotation/jakarta.annotation-api/2.1.1/3beea3ed2e687d9bd8a78c00e18951fffccefe90/jakarta.annotation-api-2.1.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.annotation/jakarta.annotation-api/2.1.1/48b9bda22b091b1f48b13af03fe36db3be6e1ae3/jakarta.annotation-api-2.1.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/2.21.2/60591b7d092ca1555aad8b1b3aaa0b5122f75850/jackson-datatype-jdk8-2.21.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/2.21.2/222d829578930f27afa8d9b6842393824e2eb38/jackson-datatype-jdk8-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.21.2/681aefa3c46586071742f588de85ce75451fdc90/jackson-datatype-jsr310-2.21.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.21.2/65b0cef8d997561541b7db6bbb1f6d42913b60e0/jackson-datatype-jsr310-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-parameter-names/2.21.2/42ae55da099ae22d0527a2073c149863aabbd25c/jackson-module-parameter-names-2.21.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-parameter-names/2.21.2/a9969b397887ef34f229808afc87832098221b8f/jackson-module-parameter-names-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.21.2/f961dcbcac08d3472f6f26d9ff0f1bde2868e1b8/jackson-databind-2.21.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.21.2/71ab8ff75b4fd74afdee0004173fdd15de1d6a28/jackson-databind-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.21.2/a6afc648b6ae14306ce3e7265c3730d625e68eb6/jackson-core-2.21.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.21.2/7d11eac823392f28d8ee7bda77eaadfccbab83e5/jackson-core-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.21.2/3c7533f4f166cf6422ded9bf6125a111527bf6e9/jackson-dataformat-yaml-2.21.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.21.2/61694c28cd9661c97cf160c9858ec9658360ae71/jackson-dataformat-yaml-2.21.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.yaml/snakeyaml/2.4/57156e2c0fc25e1aecce6ea754fa9aefc8eda671/snakeyaml-2.4-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.yaml/snakeyaml/2.4/e0666b825b796f85521f02360e77f4c92c5a7a07/snakeyaml-2.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.persistence/jakarta.persistence-api/3.1.0/8d479b8d71750d5c2b8e58034b80231994cba6ec/jakarta.persistence-api-3.1.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.persistence/jakarta.persistence-api/3.1.0/66901fa1c373c6aff65c13791cc11da72060a8d6/jakarta.persistence-api-3.1.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.transaction/jakarta.transaction-api/2.0.1/660c982b9f5a7c8a6613c84f6e1c8b9221a4c574/jakarta.transaction-api-2.0.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.transaction/jakarta.transaction-api/2.0.1/51a520e3fae406abb84e2e1148e6746ce3f80a1a/jakarta.transaction-api-2.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.antlr/antlr4-runtime/4.13.0/d0b2afd765be71b3dfed54c0c08b816efa05fa0d/antlr4-runtime-4.13.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.antlr/antlr4-runtime/4.13.0/5a02e48521624faaf5ff4d99afc88b01686af655/antlr4-runtime-4.13.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.aspectj/aspectjweaver/1.9.25.1/46c35556ab44fe25f92fed44ab63121180bab923/aspectjweaver-1.9.25.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.aspectj/aspectjweaver/1.9.25.1/a713c790da4d794c7dfb542b550d4e44898d5e23/aspectjweaver-1.9.25.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-websocket/10.1.54/64832a40a167791d98595ee581fcdb5205548cd2/tomcat-embed-websocket-10.1.54-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-websocket/10.1.54/d8adeb2f86a57eb1313a14eb51e5aac3525bab3c/tomcat-embed-websocket-10.1.54.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-core/10.1.54/7b201708a030f889ff63788f3bb23d5ff693990a/tomcat-embed-core-10.1.54-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-core/10.1.54/4f4b5512efa8c9263483756aae90bfb7f7c1a866/tomcat-embed-core-10.1.54.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-el/10.1.54/7de7dc117f6c3729beff5ffea3196ede3adb31d3/tomcat-embed-el-10.1.54-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-el/10.1.54/8af3510d4998478bf0eb94bf65a78479179fa88e/tomcat-embed-el-10.1.54.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-http/1.2.17/47ceca7bd2a6b82d435a30bd0bf99a95f771ca3c/reactor-netty-http-1.2.17-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-http/1.2.17/1226d44be1abd9de76412168325779cf5e207913/reactor-netty-http-1.2.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-core/1.2.17/6879c80404887f13a9def30501d3958e61d39c91/reactor-netty-core-1.2.17-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-core/1.2.17/6c44563b2e07a5742b762288320b53aa6aba6ba3/reactor-netty-core-1.2.17.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.projectreactor/reactor-core/3.7.18/860cffe5cb59cf6f79290d37329c664035e07b0c/reactor-core-3.7.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.projectreactor/reactor-core/3.7.18/99f8b7eda5e1dda549f4d99720971504e5d7d310/reactor-core-3.7.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.fusesource.hawtbuf/hawtbuf/1.11/8218f5081b357c4c79a426bae93933584ed59f0d/hawtbuf-1.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.fusesource.hawtbuf/hawtbuf/1.11/8f0e50ad8bea37b84b698ec40cce09e47714a63e/hawtbuf-1.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jcl/6.2.18/5202d0db1f89404f08f2a23b5efb477136da16c3/spring-jcl-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jcl/6.2.18/b50ba0abcca7c86cd9ee20bb266a576c6f76ef7/spring-jcl-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.15.11/923394757a6e1497babf266fd578236cfc583cdb/micrometer-commons-1.15.11-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.15.11/23dd854ea945cdf7fed1ad98c83221e8d404fcf1/micrometer-commons-1.15.11.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.glassfish.jaxb/txw2/4.0.6/b6d7048229df9b0b3abed0d12d3bd0e4c05c96b3/txw2-4.0.6-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.glassfish.jaxb/txw2/4.0.6/4f4cd53b5ff9a2c5aa1211f15ed2569c57dfb044/txw2-4.0.6.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.sun.istack/istack-commons-runtime/4.1.2/95757fed099f3293a3510c88a83a2f0b2985fe21/istack-commons-runtime-4.1.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.sun.istack/istack-commons-runtime/4.1.2/18ec117c85f3ba0ac65409136afa8e42bc74e739/istack-commons-runtime-4.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-model/1.3.10/ef4d7146da05ec6417b1aeb80e799bbb134e6e0a/prometheus-metrics-model-1.3.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-model/1.3.10/e74c144f68e0258cbbdea64d4e387e65ebae6329/prometheus-metrics-model-1.3.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-config/1.3.10/ff420fe2a5b9bbe9834f42d82ae665bd1dd97bb4/prometheus-metrics-config-1.3.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-config/1.3.10/4fe03e3cc60188a32385bbd4559368842815e435/prometheus-metrics-config-1.3.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-models-jakarta/2.2.15/a7e3eb2822b2b769c8dbb0893181093fe435cb6d/swagger-models-jakarta-2.2.15-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-models-jakarta/2.2.15/664bc63998b703b3e695a00f502f6091b8c7815f/swagger-models-jakarta-2.2.15.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.21/3707cf0c88e3ad74a24c99e357906a53ea24b557/jackson-annotations-2.21-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.21/b1bc1868bf02dc0bd6c7836257a036a331005309/jackson-annotations-2.21.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http2/4.1.132.Final/2a3cb578983f2b7edaaf27eb9737d2ac76d2fbd4/netty-codec-http2-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http2/4.1.132.Final/3678e89fbe1bdc4a95a4ea7677f9c9463050ff18/netty-codec-http2-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler-proxy/4.1.132.Final/7414ae1a62a198fa71cc93112dc137e61bab9732/netty-handler-proxy-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler-proxy/4.1.132.Final/85db7cc65ee108aaaf97def690e6a0f2d6ed4d66/netty-handler-proxy-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.1.132.Final/9af9023d62141bd377b04fa4ef8e474ce164081e/netty-codec-http-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.1.132.Final/98d7ecb9d5ebfa7bb680b31ce21b713172e44218/netty-codec-http-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.1.132.Final/91c4ccba9efb072e81e8383af74f719b27cd0099/netty-resolver-dns-native-macos-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.1.132.Final/1a1e8a7b2dbf5ee6da6a4835cb29592830319ad2/netty-resolver-dns-native-macos-4.1.132.Final-osx-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-classes-macos/4.1.132.Final/99f4432ed9f0ba34197d5d5779f14a56d3cd5537/netty-resolver-dns-classes-macos-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-classes-macos/4.1.132.Final/88d15a773cd6e37db6963801a8789ef5a7815d05/netty-resolver-dns-classes-macos-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns/4.1.132.Final/164c456411ffbedf9cfe927eca5d2a4de5803dec/netty-resolver-dns-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns/4.1.132.Final/9d2ea5b74a53a40fe450348a2397765157e07c88/netty-resolver-dns-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.132.Final/95244d9129e0e2a164aafc1ecf65b1f1b933471a/netty-transport-native-epoll-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.132.Final/1d00bbec8ad483f47c5cf262014ca8455ad54114/netty-transport-native-epoll-4.1.132.Final-linux-x86_64.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.reactivestreams/reactive-streams/1.0.4/d3cddd3497e618c6d3810ef439f13666f889abe4/reactive-streams-1.0.4-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.reactivestreams/reactive-streams/1.0.4/3864a1320d97d7b045f729a326e1e077661f31b7/reactive-streams-1.0.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-core/1.5.32/75182e23e190e53c5a70e495a57b3c8679048a9a/logback-core-1.5.32-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-core/1.5.32/fdfb3ff9a842303d4a95207294a6c6bc64e2605d/logback-core-1.5.32.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.24.3/a9741c71e05aab4f5624a1cb3c1cec6d833b8701/log4j-api-2.24.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.24.3/b02c125db8b6d295adf72ae6e71af5d83bce2370/log4j-api-2.24.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.1.132.Final/df57e5ba890fa2246159e4739a5ea32801b76911/netty-handler-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.1.132.Final/f9aa2a74b5701e2f55cd4fde48a5dbf19e787c48/netty-handler-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-dns/4.1.132.Final/e996e7a6cde3665d98e04cd83b347afe7a646d37/netty-codec-dns-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-dns/4.1.132.Final/46cd5f5cb6bdaa0342677e4d9464086be1c2e05/netty-codec-dns-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-socks/4.1.132.Final/57b48ff5304b1e71750100c5f7e3830e8e5aeb4c/netty-codec-socks-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec-socks/4.1.132.Final/513f6762d9d4c22994097b9a4d1e90ae3ddd4242/netty-codec-socks-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.1.132.Final/e083f8beb1a0e2e0a2cb9a505ea28763dc439873/netty-codec-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.1.132.Final/be0a858f9084d28a174762447424042552822340/netty-codec-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.1.132.Final/6c1712f5acac3a92c6ca0cb272e42274de69aa8a/netty-transport-classes-epoll-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.1.132.Final/43decf1907624496152c6c750a29115f4411a77/netty-transport-classes-epoll-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.1.132.Final/1cb4d07c8ad8375d0dfba17380e55e7f1ccbed4d/netty-transport-native-unix-common-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.1.132.Final/f99fe43598256eae17b261c054e071c83b229b90/netty-transport-native-unix-common-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.1.132.Final/42916385f7d55bfdc290caecdb1f7403ffd71743/netty-transport-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.1.132.Final/393c78e18deaf8b5ce4eb222608091ea80a9ef3c/netty-transport-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.1.132.Final/39a74ffa0d682fd791b773472623fd4c8c6e8ea6/netty-buffer-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.1.132.Final/a10c8fa0d04f734bfc6cad77c1630f29d3e69a03/netty-buffer-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.1.132.Final/f76d133ed6ed161a5e454d165f50c73fc60ad043/netty-resolver-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.1.132.Final/738aa39ef3a2b22f01ffde2e06dd9167784b5428/netty-resolver-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.1.132.Final/5091214eb2f21376814117c04181c526a919f022/netty-common-4.1.132.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.1.132.Final/14b8a487c8b9a105c718a44e3805cc538a08e523/netty-common-4.1.132.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.17.0/f409092a9f723034a839327029255900a19742b4/commons-lang3-3.17.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.17.0/b17d2136f0460dcc0d2016ceefca8723bdf4ee70/commons-lang3-3.17.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-annotations-jakarta/2.2.15/60388d3e464504b851660d48c3d486451487940/swagger-annotations-jakarta-2.2.15-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-annotations-jakarta/2.2.15/951eda18dbce0397347056aceff38d02710ec866/swagger-annotations-jakarta-2.2.15.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.validation/jakarta.validation-api/3.0.2/b1581d1ef516be94c473c0f4d97e59e394c70150/jakarta.validation-api-3.0.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.validation/jakarta.validation-api/3.0.2/92b6631659ba35ca09e44874d3eb936edfeee532/jakarta.validation-api-3.0.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.oracle.database.jdbc/ojdbc11/23.7.0.25.01/bc15f00ebacbeb0669f0ed925917c177912db7af/ojdbc11-23.7.0.25.01-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.oracle.database.jdbc/ojdbc11/23.7.0.25.01/665f52abef9122ce003b5cfc1d9d44f7302e2cfe/ojdbc11-23.7.0.25.01.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/angus-activation/2.0.3/2639ddee2a9fc3d0cfa64a5a4226394089c1f97c/angus-activation-2.0.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.eclipse.angus/angus-activation/2.0.3/7f80607ea5014fef0b1779e6c33d63a88a45a563/angus-activation-2.0.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-exposition-formats/1.3.10/991d8d3dc4bf900492eb8df7549ba6db90b3bd26/prometheus-metrics-exposition-formats-1.3.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-exposition-formats/1.3.10/9f8433c962ff720dc2c83f6c2e8af069dd36a898/prometheus-metrics-exposition-formats-1.3.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jboss.logging/jboss-logging/3.6.3.Final/672a66768747a183de4a43110f5fa5a430f6f715/jboss-logging-3.6.3.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.jboss.logging/jboss-logging/3.6.3.Final/1cc9f976725720bb4a66f80af3e3aa6b9890d969/jboss-logging-3.6.3.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hibernate.common/hibernate-commons-annotations/7.0.3.Final/bc6f0ff5d4dab9fcfa101136553b72d8e5fb1561/hibernate-commons-annotations-7.0.3.Final-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hibernate.common/hibernate-commons-annotations/7.0.3.Final/e183c4be8bb41d12e9f19b374e00c34a0a85f439/hibernate-commons-annotations-7.0.3.Final.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.smallrye/jandex/3.2.0/8bce4f4ac7b541144b3b3e9f208fb9f5c04acf1c/jandex-3.2.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.smallrye/jandex/3.2.0/f17ad860f62a08487b9edabde608f8ac55c62fa7/jandex-3.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml/classmate/1.7.3/51e15ea3494c9f095b984e19520124a0ab2d67dd/classmate-1.7.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.fasterxml/classmate/1.7.3/f61c7e7b81e9249b0f6a05914eff9d54fb09f4a0/classmate-1.7.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy/1.17.8/eee02528ad20b5f82787679611056fecfe79aabc/byte-buddy-1.17.8-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy/1.17.8/af5735f63d00ca47a9375fae5c7471a36331c6ed/byte-buddy-1.17.8.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.inject/jakarta.inject-api/2.0.1/569d6c5f18d6ff83c82152d1870cf0faf830c594/jakarta.inject-api-2.0.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/jakarta.inject/jakarta.inject-api/2.0.1/4c28afe1991a941d7702fe1362c365f0a8641d1e/jakarta.inject-api-2.0.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hdrhistogram/HdrHistogram/2.2.2/98d2938c622fbb34db0374c9c720233f702183ac/HdrHistogram-2.2.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hdrhistogram/HdrHistogram/2.2.2/7959933ebcc0f05b2eaa5af0a0c8689fa257b15c/HdrHistogram-2.2.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.latencyutils/LatencyUtils/2.0.3/fbc38259e2077a428984637d811dac542a6a913e/LatencyUtils-2.0.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.latencyutils/LatencyUtils/2.0.3/769c0b82cb2421c8256300e907298a9410a2a3d3/LatencyUtils-2.0.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-exposition-textformats/1.3.10/9014e82a8950b3651feca629005c5cb61bb6ffaf/prometheus-metrics-exposition-textformats-1.3.10-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/io.prometheus/prometheus-metrics-exposition-textformats/1.3.10/7475c21ee94b4c46ff0394a2df02b3d2c5443690/prometheus-metrics-exposition-textformats-1.3.10.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-test/3.5.14/8e6890dec535f54973dda50ce87da9fe491b0dbb/spring-boot-starter-test-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-test/3.5.14/ecee623a0e85a900243b41c5cae994c41f12845e/spring-boot-starter-test-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-params/5.12.2/73f77dc960d70fcd16937198bfdda1b930bed147/junit-jupiter-params-5.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-params/5.12.2/ff1434a66d1fb84c2c709cde2e2d56d5c8f4fad3/junit-jupiter-params-5.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-api/5.12.2/e6db7ccf02f4e2a30358a78383311fbc92b238c1/junit-jupiter-api-5.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-api/5.12.2/6de3a3256c5d90f4a439edcb6c2e8dc5180907b0/junit-jupiter-api-5.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-commons/1.12.2/3ed275ba1154f18e77d841ae1ce83a592579a267/junit-platform-commons-1.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-commons/1.12.2/b89e88a89ee009937374a4c96912e007b34c8e35/junit-platform-commons-1.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter/5.12.2/9c1abe3ede704e951fa5329365daa7a4cb444ed5/junit-jupiter-5.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter/5.12.2/64d3ec64ae06517bc14b7faaaec7c996b0d05bea/junit-jupiter-5.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test-autoconfigure/3.5.14/869bd10c76c23c07c17acc3ade317d9c9f40abb5/spring-boot-test-autoconfigure-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test-autoconfigure/3.5.14/a7520c021b2db1c8f0432c2abe0895be284017a/spring-boot-test-autoconfigure-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test/3.5.14/28886ff2008c963d43f209c09cd06cdc8f87aaa8/spring-boot-test-3.5.14-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test/3.5.14/7c5bcb9fbb87baa2a082908ddb6b7f7e803e98d/spring-boot-test-3.5.14.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-test/6.2.18/f469c9e4c603fc6f575dd59454c8e47106aa2048/spring-test-6.2.18-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.springframework/spring-test/6.2.18/8f8ee868a16e7776f119ec51be555739eed40934/spring-test-6.2.18.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.jayway.jsonpath/json-path/2.9.0/a1ae84a6b97263c7ea566dfa73d5ac2271743e44/json-path-2.9.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.jayway.jsonpath/json-path/2.9.0/37fe2217f577b0b68b18e62c4d17a8858ecf9b69/json-path-2.9.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.minidev/json-smart/2.5.2/54ce4d95aae22766435b59a24c2dd4e35696e471/json-smart-2.5.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.minidev/json-smart/2.5.2/95d166b18f95907be0f46cdb9e1c0695eed03387/json-smart-2.5.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.assertj/assertj-core/3.27.7/b015035532daebce8e3bac651fc14f883c03b770/assertj-core-3.27.7-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.assertj/assertj-core/3.27.7/2f4f64f054c9d618d4b1d89e7611559f5e2cfff7/assertj-core-3.27.7.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/4.2.2/e42153d2401c2c827729bd340fdee335875ddfd3/awaitility-4.2.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/4.2.2/7336242073ebf83fe034e42b46a403c5501b63c9/awaitility-4.2.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest/3.0/9344495cae4f29f88b2e3d8927878dca65cb42bd/hamcrest-3.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest/3.0/8fd9b78a8e6a6510a078a9e30e9e86a6035cfaf7/hamcrest-3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.mockito/mockito-junit-jupiter/5.17.0/2845f96e486603334a5bcb97e8e97d877e70cb47/mockito-junit-jupiter-5.17.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.mockito/mockito-junit-jupiter/5.17.0/4399e19e3fb5b55230027583323e4c883d5da07d/mockito-junit-jupiter-5.17.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.mockito/mockito-core/5.17.0/fccd4848a20c5cb3abd8bb066d7f0253985750b6/mockito-core-5.17.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.mockito/mockito-core/5.17.0/f5fe5a2f94eb65f4f83ca0607bfe13ec0d9c6f3b/mockito-core-5.17.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.skyscreamer/jsonassert/1.5.3/a0820ac5c558fe0032d3d400792b184bf960a328/jsonassert-1.5.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.skyscreamer/jsonassert/1.5.3/aaa43e0823d2a0e106e8754d6a9c4ab24e05e9bc/jsonassert-1.5.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.xmlunit/xmlunit-core/2.10.4/9af3ef82a9aa83420ebf8e76bc95baa77e32b8d2/xmlunit-core-2.10.4-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.xmlunit/xmlunit-core/2.10.4/eff1eddcdb52fdeaa7e28ca68301db49361d8bec/xmlunit-core-2.10.4.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.opentest4j/opentest4j/1.3.0/afb8ff23cffb021c56f333953aebfe6e8818568e/opentest4j-1.3.0-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.opentest4j/opentest4j/1.3.0/152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e/opentest4j-1.3.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apiguardian/apiguardian-api/1.1.2/e0787a997746ac32639e0bf3cb27af8dce8a3428/apiguardian-api-1.1.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.apiguardian/apiguardian-api/1.1.2/a231e0d844d2721b0fa1b238006d15c6ded6842a/apiguardian-api-1.1.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value=""/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.minidev/accessors-smart/2.5.2/a15e4228860d5dbb6b7c18070ee6cc798b5be48a/accessors-smart-2.5.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.minidev/accessors-smart/2.5.2/ce16fd235cfee48e67eda33e684423bba09f7d07/accessors-smart-2.5.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.17.8/ad713f9f25bfd02e938d318744b91e66326348be/byte-buddy-agent-1.17.8-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.17.8/f09415827a71be7ed621c7bd02550678f28bc81c/byte-buddy-agent-1.17.8.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.vaadin.external.google/android-json/0.0.20131108.vaadin1/bf42d7e47a3228513b626dd7d37ac6f072aeca4f/android-json-0.0.20131108.vaadin1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/com.vaadin.external.google/android-json/0.0.20131108.vaadin1/fa26d351fe62a6a17f5cda1287c1c6110dec413f/android-json-0.0.20131108.vaadin1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.7.1/eed93b6cd5ba28fe09a6a11d08f62a3c0d4817ec/asm-9.7.1-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.7.1/f0ed132a49244b042cd0e15702ab9f2ce3cc8436/asm-9.7.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-launcher/1.12.2/9615c174aaef00ac0ea45ed0a09815e05b2f8242/junit-platform-launcher-1.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-launcher/1.12.2/79d49ad13017c67a8bf76e10ba5ac8937d811772/junit-platform-launcher-1.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-engine/5.12.2/7d90bea4dd1ef8483f7d58b4b74ff00dc56e4cd8/junit-jupiter-engine-5.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-engine/5.12.2/b8df7575b8cd3a94dbe27b481d1cd52c57864559/junit-jupiter-engine-5.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-engine/1.12.2/ca2b7ff5842903db239d851da45cf926b94134c6/junit-platform-engine-1.12.2-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-engine/1.12.2/8519ece93f91b8115705d36be2c36d49808935cd/junit-platform-engine-1.12.2.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.objenesis/objenesis/3.3/5fef34eeee6816b0ba2170755a8a9db7744990c3/objenesis-3.3-sources.jar" kind="lib" path="C:/Users/BabuGundelli/.gradle/caches/modules-2/files-2.1/org.objenesis/objenesis/3.3/1049c09f1de4331e8193e579448d0916d75b7631/objenesis-3.3.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="test"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+</classpath>

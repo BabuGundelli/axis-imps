@@ -1,0 +1,29 @@
+import org.jpos.iso.ISOUtil;
+ 
+  
+  if(message.getMTI().equals("0800")){
+	message.setResponseMTI();
+	message.set(39,"00");
+	source.send(message);
+}
+//Process the Request and create response
+if(message.getMTI().equals("1200")){
+ 
+    String rc="000";
+    message.setResponseMTI();
+	message.set(39,rc);
+	
+if(message.getString(3).equals("970000")) {
+		message.set(125,"SBAINRSBSTF20180612A        +0000000001035151SRINIVAS GOUD VASU                                                                                                   +0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000000000000+0000000001035151+0000000000400000+0000000001435151");
+		message.set(127, "00666321546312");
+	}
+	if(rc.equals("00")){
+	    //ISOUtil.sleep(15000);   
+    }
+    source.send(message);
+ }
+
+
+
+
+

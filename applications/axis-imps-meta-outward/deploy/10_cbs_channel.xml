@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+
+<channel-adaptor name='clientsimulator-adaptor' 
+    class="org.jpos.q2.iso.ChannelAdaptor" logger="Q2">
+ <channel class="org.jpos.iso.channel.NACChannel"  logger="Q2"
+       packager="org.jpos.iso.packager.XMLPackager">
+  <!-- <property name="host" value="172.30.17.6" /> 172.30.17.6
+  <property name="port" value="43100" /> 43100 -->
+  
+  
+     <property name="host" value="127.0.0.1" />
+     <property name="port" value="43100" />
+     <property name="timeout" value="600000"/> 
+ </channel>
+ <in>cbs-send</in>
+ <out>cbs-receive</out>
+ <reconnect-delay>10000</reconnect-delay>
+</channel-adaptor>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true" scanPeriod="30 seconds">
+
+    <property name="logging.log_dir" value="./logs" />
+    <property name="infoLogName" value="imps-axis" />
+    <property name="infoxmlLogName" value="imps-axis-xml" />
+    <property name="debugLogName" value="trace" />
+    <property name="USER_HOME" value="./logs" />
+    <property name="msp" value="msp-" />
+
+    <!-- General Info Appender -->
+    <appender name="dailyRollingFileAppender" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${logging.log_dir}/${infoLogName}.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${logging.log_dir}/${infoLogName}.%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d [%thread] %-5level %logger{35} [%file:%line] - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Debug Appender -->
+    <appender name="debugLogAppender" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${logging.log_dir}/${debugLogName}.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${logging.log_dir}/${debugLogName}.%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d [%thread] %-5level %logger{35} [%file:%line] - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- XML Appender -->
+    <appender name="dailyRollingXMLFileAppender" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${logging.log_dir}/${infoxmlLogName}.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${logging.log_dir}/${infoxmlLogName}.%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d [%thread] %-5level %logger{35} [%file:%line] - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+
+    <!-- Sifting Appender -->
+    <appender name="SIFT" class="ch.qos.logback.classic.sift.SiftingAppender">
+        <discriminator>
+            <key>mspid</key>
+            <defaultValue>system</defaultValue>
+        </discriminator>
+        <sift>
+            <appender name="FILE-${mspid}" class="ch.qos.logback.core.rolling.RollingFileAppender">
+                <file>${logging.log_dir}/msp-${mspid}.log</file>
+                <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+                    <fileNamePattern>${USER_HOME}/msp-${mspid}.%d{yyyy-MM-dd}.log.zip</fileNamePattern>
+                    <maxHistory>30</maxHistory>
+                </rollingPolicy>
+                <triggeringPolicy class="ch.qos.logback.core.rolling.SizeBasedTriggeringPolicy">
+                    <maxFileSize>10MB</maxFileSize>
+                </triggeringPolicy>
+                <encoder>
+                    <pattern>%d{HH:mm:ss:SSS} | %-5level | %thread | %logger{20} | %msg%n%rEx</pattern>
+                </encoder>
+            </appender>
+        </sift>
+    </appender>
+
+    <!-- Loggers -->
+    <logger name="org.jpos.transaction" level="WARN" additivity="false">
+        <appender-ref ref="debugLogAppender" />
+    </logger>
+
+    <logger name="org.jpos.space" level="ERROR" additivity="false">
+        <appender-ref ref="debugLogAppender" />
+    </logger>
+
+    <logger name="olivecrypto.logger" level="WARN" additivity="false">
+        <appender-ref ref="debugLogAppender" />
+        <appender-ref ref="SIFT" />
+    </logger>
+
+    <logger name="olivecrypto.imps" level="DEBUG" additivity="false">
+        <appender-ref ref="dailyRollingXMLFileAppender" />
+    </logger>
+
+    <logger name="olivecrypto.imps.reqpay.service" level="INFO" additivity="false">
+        <appender-ref ref="dailyRollingFileAppender" />
+    </logger>
+
+    <logger name="IMPSXML" level="INFO" additivity="false">
+        <appender-ref ref="dailyRollingXMLFileAppender" />
+    </logger>
+
+    <logger name="org.hibernate.stat" level="WARN" additivity="false">
+        <appender-ref ref="dailyRollingFileAppender" />
+    </logger>
+
+    <logger name="com.olive" level="INFO" additivity="false">
+        <appender-ref ref="dailyRollingFileAppender" />
+    </logger>
+
+    <logger name="com.zaxxer.hikari.pool.HikariPool" level="WARN" additivity="false">
+        <appender-ref ref="dailyRollingFileAppender" />
+    </logger>
+
+    <!-- Root Logger -->
+    <root level="INFO">
+        <appender-ref ref="dailyRollingFileAppender" />
+    </root>
+</configuration>

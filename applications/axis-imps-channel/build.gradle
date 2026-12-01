@@ -1,0 +1,108 @@
+plugins {
+	id 'java'
+	id 'eclipse'
+	id "org.cyclonedx.bom" version "1.8.2"
+	id 'org.springframework.boot' version '3.5.14'
+	id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'olivecrypto.imps'
+version = '1.0.0'
+
+jar.enabled=false
+bootJar.enabled=true
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+configurations {
+	compileOnly {
+		extendsFrom annotationProcessor
+	}
+}
+
+repositories {
+   mavenCentral()
+    gradlePluginPortal()
+    maven {
+        url "https://plugins.gradle.org/m2/"
+    }
+    maven {
+        url "https://repo.grails.org/grails/core/"
+    }
+    maven {
+            name = "oliveNexus"
+            url = uri('https://maven.olivecrypto.com/repository/olive-maven-release/')
+           allowInsecureProtocol = true
+            credentials {
+                username = 'olive-ci-deployer'.trim()
+                password = 'Olive123!'.trim()
+            }
+            authentication {
+                create("basic", BasicAuthentication)
+            }
+    }
+
+    maven {
+            name = "oliveNexus"
+            url = uri('https://maven.olivecrypto.com/repository/olive-maven-snapshot/')
+           allowInsecureProtocol = true
+            credentials {
+                username = 'olive-ci-deployer'.trim()
+                password = 'Olive123!'.trim()
+            }
+            authentication {
+                create("basic", BasicAuthentication)
+            }
+    }
+}
+
+dependencies{
+    //Olive dependencies
+   implementation 'olivecrypto-oneimps:imps-common-vo:1.0.14-RELEASE:prod@jar'
+   //implementation project(':imps-common-vo')
+   //implementation "com.olivecrypto.imps:imps-common-vo:${sharedModulesVersion}"
+   implementation 'olivecrypto:olive-jpos:2.1.0-RELEASE@jar'
+
+	
+    // Spring Boot Starters
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-validation:3.5.0'
+	implementation 'org.springframework.boot:spring-boot-starter-webflux'
+    
+	
+
+    // Utilities
+    implementation 'commons-codec:commons-codec:1.17.1'
+    implementation("com.google.code.gson:gson:2.13.1")
+	compileOnly 'org.projectlombok:lombok'
+	developmentOnly 'org.springframework.boot:spring-boot-devtools'
+	annotationProcessor 'org.projectlombok:lombok'
+	
+    //Junit test
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	testImplementation 'io.projectreactor:reactor-test'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    // XML / SOAP / JAXB
+	implementation("jakarta.xml.bind:jakarta.xml.bind-api:3.0.1")
+    runtimeOnly("org.glassfish.jaxb:jaxb-runtime:3.0.1")
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+}
+
+tasks.withType(JavaCompile) {
+    options.compilerArgs << '-parameters'
+}
+
+cyclonedxBom {
+    destination = file("$buildDir/reports")
+    outputName = "bom"
+    outputFormat = "json"
+    includeConfigs = ["runtimeClasspath"]
+    //skipConfigs = ["testRuntimeClasspath", "testCompileClasspath"]
+}

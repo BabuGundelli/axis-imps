@@ -1,0 +1,42 @@
+2026-12-01 15:20:14,018 INFO {apiName:P2A, txnId:12345678iuhhuijbhy7tfvbjnij, responsecode:null, TimeGap:{E-02-PROCESS_END: 1, TotalSpent: 1 }, failureMsg:EPH_VERIFICATION_NULL_RESPONSE}
+2026-12-01 15:20:18,501 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:18,522 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 21, TotalSpent: 21 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:18,530 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:18,532 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 2, TotalSpent: 2 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:18,560 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:18,562 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 2, TotalSpent: 2 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:18,586 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:18,594 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 8, TotalSpent: 8 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:18,603 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:18,612 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:18,614 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 3, TotalSpent: 3 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:18,632 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:18,634 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 2, TotalSpent: 2 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:18,645 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:18,648 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 3, TotalSpent: 3 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,602 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:19,638 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,678 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:19,683 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 5, TotalSpent: 5 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,689 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:19,700 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 11, TotalSpent: 11 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,736 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:19,739 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 3, TotalSpent: 3 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,847 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot invoke "olivecrypto.imps.domain.ServiceProvider.getFalconworkflowval()" because "sp" is null}
+2026-12-01 15:20:19,883 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 36, TotalSpent: 36 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,901 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:19,903 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 2, TotalSpent: 2 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,925 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:19,937 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 12, TotalSpent: 12 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:19,949 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:Cannot read field "creditMessage" because "req" is null}
+2026-12-01 15:20:19,952 INFO {apiName:API, txnId:TXN1, responsecode:null, TimeGap:{E-02-PROCESS_END: 3, TotalSpent: 3 }, failureMsg:For input string: "dummy"}
+2026-12-01 15:20:20,431 INFO {apiName:FITJEE, txnId:TXN123, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:fail}
+2026-12-01 15:20:20,439 INFO {apiName:FITJEE, txnId:TXN123, responsecode:null, TimeGap:{TotalSpent: 0 }}
+2026-12-01 15:20:20,571 INFO {apiName:FITJEE, txnId:TXN123, responsecode:null, TimeGap:{TotalSpent: 0 }}
+2026-12-01 15:20:20,978 INFO {apiName:FITJEE, txnId:TXN001, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:ERR}
+2026-12-01 15:20:21,204 INFO {apiName:TEST, txnId:123, responsecode:null, TimeGap:{TotalSpent: 0 }}
+2026-12-01 15:20:21,299 INFO {apiName:TEST, txnId:123, responsecode:null, TimeGap:{TotalSpent: 0 }}
+2026-12-01 15:20:21,336 INFO {apiName:TEST, txnId:123, responsecode:null, TimeGap:{E-02-RECEIVED_RESPONSE: 4, E-03-PROCESS_END: 1, TotalSpent: 5 }, cbsIpPort:127.0.0.1}
+2026-12-01 15:20:26,470 INFO {apiName:null, txnId:null, responsecode:null, TimeGap:{E-02-RECEIVED_RESPONSE: 1, TotalSpent: 1 }}
+2026-12-01 15:20:26,516 INFO {apiName:null, txnId:null, responsecode:null, TimeGap:{TotalSpent: 0 }}
+2026-12-01 15:20:27,755 INFO {apiName:null, txnId:null, responsecode:null, TimeGap:{TotalSpent: 0 }, failureMsg:error}

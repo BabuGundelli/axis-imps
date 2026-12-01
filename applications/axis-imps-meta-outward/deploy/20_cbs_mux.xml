@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+
+<mux class="org.jpos.q2.iso.QMUX" logger="Q2" name="cbs-host-mux">
+ <in>cbs-receive</in>
+ <out>cbs-send</out>
+ <unhandled>cbs-unhandled</unhandled>
+ <!--<request-listener class="olivecrypto.upi.bank.ISOTimeOutListener" logger="Q2">
+  
+ </request-listener>-->
+ 
+</mux>

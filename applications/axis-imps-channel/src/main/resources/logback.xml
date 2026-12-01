@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true" scanPeriod="30 seconds">
+
+	<property name="HOME_LOG" value="./logs/app.log" />
+	<property name="API_LOG" value="./logs/api.log" />
+
+
+	<appender name="dailyRollingFileAppender"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>${HOME_LOG}</file>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+
+			<!-- daily rollover -->
+			<fileNamePattern>./logs/archived/app.%d{yyyy-MM-dd}.%i.log.gz</fileNamePattern>
+			<!-- keep 30 days' worth of history -->
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy">
+				<maxFileSize>2GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+		<encoder>
+			<!--  <encoder
+			class="ch.qos.logback.core.encoder.LayoutWrappingEncoder"> 
+           <layout class="olivecrypto.cbdc.wsp.util.MaskingPatternLayout">
+	           <maskPattern>\"accountNumber\"\s*:\s*\"(.*?)\"</maskPattern>  
+		       <maskPattern>\"mobileNumber\"\s*:\s*\"(.*?)\"</maskPattern>  
+		       <maskPattern>(\d+\.\d+\.\d+\.\d+)</maskPattern>  
+		       <maskPattern>(\w+@\w+\.\w+)</maskPattern>  -->
+			<Pattern>%d [%thread] %level [%file:%line] %msg%n</Pattern>
+			<!-- </layout> -->
+		</encoder>
+	</appender>
+
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_DAILY_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold> <!-- default 20, means drop
+		lower event when has 20% capacity remaining -->
+		<appender-ref ref="dailyRollingFileAppender" />
+		<queueSize>512</queueSize> <!-- default 256 -->
+		<includeCallerData>true</includeCallerData><!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+
+	<appender name="API_LOG"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>${API_LOG}</file>
+
+		<encoder>
+			<pattern>%date [%thread] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/archived/api.%d{yyyy-MM-dd}.%i.log.gz</fileNamePattern>
+
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy">
+				<maxFileSize>2GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_XML_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold> <!-- default 20, means drop
+		lower event when has 20% capacity remaining -->
+		<appender-ref ref="API_LOG" />
+		<queueSize>512</queueSize> <!-- default 256 -->
+		<includeCallerData>true</includeCallerData><!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+
+
+	 <appender name="REQTRACE_LOG"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./logs/req_trace.log</file>
+
+		<encoder>
+			<pattern>%date %level %msg%n</pattern>
+		</encoder>
+
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<FileNamePattern>./logs/req_trace.%d{yyyy-MM-dd}.%i.log.gz</FileNamePattern>
+			<maxHistory>30</maxHistory>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy">
+				<maxFileSize>2GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+
+	</appender>
+
+ 
+
+	<appender name="OLIVE_THREAD_POOL"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>./log/olive_thread_pool.log</file>
+		<encoder>
+			<pattern>%date %level [%thread] %logger{10} [%file:%line] %msg%n
+			</pattern>
+		</encoder>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>./logs/olive_thread_pool.%d{yyyy-MM-dd}.%i.log.gz
+			</fileNamePattern>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy">
+				<maxFileSize>5GB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+		</rollingPolicy>
+	</appender>
+
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_THREAD_POOL_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold> <!-- default 20, means drop
+		lower event when has 20% capacity remaining -->
+		<appender-ref ref="OLIVE_THREAD_POOL" />
+		<queueSize>512</queueSize> <!-- default 256 -->
+		<includeCallerData>true</includeCallerData><!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+
+
+	<appender name="http-stats"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<File>./log/http-stats.log</File>
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<FileNamePattern>./logs/http-stats.%d{yyyy-MM-dd}.log
+			</FileNamePattern>
+			<maxHistory>30</maxHistory>
+		</rollingPolicy>
+		<encoder>
+			<Pattern>%d [%thread] %-5level %logger{35} [%file:%line] - %msg %n
+			</Pattern>
+		</encoder>
+	</appender>
+
+	<!-- added for Async file logging -->
+	<appender name="ASYNC_HTTP_STATS_FILE"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<discardingThreshold>0</discardingThreshold> <!-- default 20, means drop
+		lower event when has 20% capacity remaining -->
+		<appender-ref ref="http-stats" />
+		<queueSize>512</queueSize> <!-- default 256 -->
+		<includeCallerData>true</includeCallerData><!-- default false -->
+		<!-- <neverBlock>false</neverBlock> default false, set to true to cause 
+			the Appender not block the application and just drop the messages -->
+	</appender>
+
+	 
+	<logger name="olive_thread_pool" additivity="false"
+		level="debug">
+		<appender-ref ref="ASYNC_THREAD_POOL_FILE" />
+	</logger>
+
+	<logger name="http-pool" additivity="false">
+		<level value="TRACE" />
+		<appender-ref ref="ASYNC_HTTP_STATS_FILE" />
+	</logger>
+
+ 
+
+	<logger name="olivecrypto.imps" level="debug" additivity="false">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</logger>
+
+	<logger name="API_LOG" additivity="false">
+		<level value="DEBUG" />
+		<appender-ref ref="ASYNC_XML_FILE" />
+	</logger>
+
+ 
+	<root level="error">
+		<appender-ref ref="ASYNC_DAILY_FILE" />
+	</root>
+
+	 
+	<logger name="org.springframework.core.log.LogAccessor" level="INFO" />
+  
+	<logger name="ReqTrace" level="debug" additivity="false">
+		<appender-ref ref="REQTRACE_LOG" />
+	</logger>
+
+</configuration>
