@@ -65,19 +65,17 @@ repositories {
 	mavenCentral()
 	maven { url "https://plugins.gradle.org/m2/" }
     maven { url "https://repo.spring.io/libs-milestone" }
-	maven { url "http://35.154.46.143:8081/artifactory"
-	setAllowInsecureProtocol(true)
-           credentials {
-                    username= "oliveteam"
-                    password= "olive123!"
-           }
-           metadataSources {
-              mavenPom()
-              artifact()
-           }
-           authentication {
-            basic(BasicAuthentication)
-           }
+	maven {
+            name = "oliveNexus"
+            url = uri('https://maven.olivecrypto.com/repository/olive-maven-snapshot/')
+           allowInsecureProtocol = true
+            credentials {
+                username = 'olive-ci-deployer'.trim()
+                password = 'Olive123!'.trim()
+            }
+            authentication {
+                create("basic", BasicAuthentication)
+            }
         }
         maven {
             name = "oliveNexus"
